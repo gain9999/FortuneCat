@@ -204,7 +204,7 @@ function showResult(fortuneText) {
     if (questionnaireCard) questionnaireCard.style.display = 'none';
     if (resultCard) resultCard.style.display = 'block';
     if (fortuneTextEl) fortuneTextEl.textContent = fortuneText;
-    if (fortuneDateEl) fortuneDateEl.innerHTML = `Fortune revealed on ${formatDate()}<br><small>🐾 Get your cat fortune at https://gain9999.github.io/FortuneCat/ 🐾</small>`;
+    if (fortuneDateEl) fortuneDateEl.innerHTML = `Fortune revealed on ${formatDate()}<br><small>🐾 Get your cat fortune at https://gain9999.github.io/fortunecat/ 🐾</small>`;
     
     if (resultCard) {
         setTimeout(() => {
