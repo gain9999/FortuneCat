@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fortune Cat - Your Lucky Predictions 🐱</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+</head>
+<body>
+    <div class="container">
+        <div class="fortune-card" id="questionnaireCard">
+            <h1>🐱 Fortune Cat</h1>
+            <p class="subtitle">The mystical cat will reveal your destiny! 🔮</p>
+            
+            <form id="fortuneForm" onsubmit="return handleFormSubmit(event)">
+                <div class="question">
+                    <label>🎨 What's your favorite color?</label>
+                    <select name="color" required>
+                        <option value="">Choose your cat's favorite...</option>
+                        <option value="red">🔴 Red</option>
+                        <option value="blue">🔵 Blue</option>
+                        <option value="green">🟢 Green</option>
+                        <option value="purple">🟣 Purple</option>
+                        <option value="gold">🟡 Gold</option>
+                        <option value="black">⚫ Black</option>
+                    </select>
+                </div>
+
+                <div class="question">
+                    <label>🔢 Pick your lucky cat number (1-9):</label>
+                    <input type="number" name="number" min="1" max="9" required placeholder="Cat's lucky number...">
+                </div>
+
+                <div class="question">
+                    <label>🌟 What draws you most?</label>
+                    <select name="element" required>
+                        <option value="">What calls to your inner cat...</option>
+                        <option value="fire">🔥 Fire - The warm hearth</option>
+                        <option value="water">🌊 Water - The flowing stream</option>
+                        <option value="earth">🌍 Earth - The solid ground</option>
+                        <option value="air">💨 Air - The gentle breeze</option>
+                        <option value="spirit">✨ Spirit - The mystical realm</option>
+                    </select>
+                </div>
+
+                <div class="question">
+                    <label>🕐 Your ideal cat nap time?</label>
+                    <select name="time" required>
+                        <option value="">When do you purr loudest...</option>
+                        <option value="dawn">🌅 Dawn - Early morning stretch</option>
+                        <option value="morning">☀️ Morning - Sunny windowsill</option>
+                        <option value="afternoon">🌤️ Afternoon - Lazy sunbeam</option>
+                        <option value="dusk">🌆 Dusk - Twilight hunting</option>
+                        <option value="night">🌙 Night - Midnight prowling</option>
+                    </select>
+                </div>
+
+                <div class="question">
+                    <label>😺 What's your current cat mood?</label>
+                    <select name="mood" required>
+                        <option value="">How does your whiskers feel...</option>
+                        <option value="excited">😻 Excited - Ready to pounce</option>
+                        <option value="calm">😌 Calm - Peaceful purring</option>
+                        <option value="curious">🤔 Curious - Investigating</option>
+                        <option value="hopeful">🥺 Hopeful - Waiting for treats</option>
+                        <option value="adventurous">🐾 Adventurous - Ready to explore</option>
+                    </select>
+                </div>
+
+                <button type="submit" class="fortune-btn">🐾 Let the Cat Reveal Your Fortune! 🔮</button>
+            </form>
+        </div>
+
+        <div class="fortune-card fortune-result" id="resultCard" style="display: none;">
+            <h2>🐱 Your Cat Fortune</h2>
+            <div class="fortune-text" id="fortuneText"></div>
+            <div class="fortune-date" id="fortuneDate"></div>
+            
+            <div class="action-buttons">
+                <button class="save-btn" id="saveBtn">📸 Save Cat Fortune</button>
+                <button class="retry-btn" id="retryBtn">🐾 Ask Cat Again</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script-working.js"></script>
+</body>
+</html>
